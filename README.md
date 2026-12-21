@@ -30,4 +30,4 @@ this is **not** a sealed or weatherproof enclosure. Only the antenna feed goes o
 
 ## Files in this repository
 
-- STEP files for each printed component: `Box`, `Lid`, `Cover_N`, `Cover_SMA
+- STEP files for each printed component: `Box`, `Lid`, `Cover_N`, `Cover_SMA`
