@@ -1,7 +1,6 @@
-Removed note 1382 from the design; the design now has no notes. Here is the GitHub README text:
-
-```markdown
 # Wismesh 1W PoE Enclosure
+
+![alt text](3dview.jpg)
 
 A compact, tidy enclosure for a 1 W RAK19007 radio with an Ethernet PoE splitter.
 It is intended for a dry, sheltered location where weather is not a concern — this
@@ -49,7 +48,3 @@ is **not** a sealed or weatherproof enclosure. Only the antenna feed goes outdoo
   detents work as intended.
 - Use M4 heat-set threaded inserts in the side bosses; tune the insert hole and
   the lid detents with a small test print if your printer runs tight or loose.
-```
-
-```
-```
