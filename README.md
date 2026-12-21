@@ -1,6 +1,7 @@
 # Wismesh 1W PoE Enclosure
 
 ![alt text](3dview.jpg)
+```markdown
 
 A compact, tidy enclosure for a 1 W RAK19007 radio and an Ethernet PoE splitter.
 It is intended for a dry, sheltered location where weather is not a concern —
